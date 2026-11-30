@@ -1,0 +1,19 @@
+# archetype: Mega Charizard Y ex and Entei ex
+# site: Game8 (Best Decks Tier List)
+# source: https://game8.co/games/Pokemon-TCG-Pocket/archives/477754
+# retrieved: 2026-11-30
+# published: 2026-11-26
+# tier: A+
+Energy: Fire
+2 Charmander A2b 8
+2 Entei ex A4a 10
+2 Charmeleon B1a 12
+1 Mega Charizard Y ex B1a 14
+1 Giant Cape A2 147
+2 Professor's Research A4b 373
+2 Flame Patch B1 217
+2 Copycat B1 225
+1 Protective Poncho B2 147
+1 Wally B4 153
+2 Rainbow Cave B4 155
+2 Poké Ball P-A 5

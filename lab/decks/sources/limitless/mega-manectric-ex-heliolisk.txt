@@ -1,23 +1,23 @@
 # archetype: Mega Manectric ex Heliolisk
 # site: Limitless (play.limitlesstcg.com)
-# source: https://play.limitlesstcg.com/tournament/6afc6869ee43ef7891477155/player/portlandpoliwags/decklist
-# retrieved: 2026-11-26
-# published: 2026-11-17
-# share: 1.5 % des joueurs (33 sur 2244, 20 tournois de 14 jours)
-# win_rate: 48.4 %
-# list: portlandpoliwags, 11e sur 145 (6-2-1), 🐧 PGX TOURNAMENT #6【 💰$5 USD + FA ⭐⭐】
-# energy: Lightning pour 20 des 20 joueurs qui la déclarent
+# source: https://play.limitlesstcg.com/tournament/6b076ea8e0b5cca158bbd910/player/ka1z0/decklist
+# retrieved: 2026-11-30
+# published: 2026-11-27
+# share: 1.3 % des joueurs (28 sur 2142, 20 tournois de 14 jours)
+# win_rate: 47.3 %
+# list: ka1z0, 7e sur 197 (8-3-1), The Dark League Tournament | $50 PRIZE POOL!!!!!
+# energy: Lightning pour 14 des 14 joueurs qui la déclarent
 Energy: Lightning
 2 Helioptile B1a 28
+1 Electrike B2b 26
 2 Mega Manectric ex B2b 27
 2 Heliolisk B4 61
-1 Electrike P-B 43
-1 Sabrina A1 225
 1 Cyrus A2 150
+1 Repel A3a 64
 1 Copycat B1 225
 2 Clemont's Backpack B1a 66
 2 Clemont B1a 68
 1 Training Area B2 153
-1 Elegant Cape B3b 65
+1 Field Blower B3 147
 2 Poké Ball P-A 5
 2 Professor's Research P-A 7

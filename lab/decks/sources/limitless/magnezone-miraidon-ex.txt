@@ -1,12 +1,12 @@
 # archetype: Magnezone Miraidon ex
 # site: Limitless (play.limitlesstcg.com)
-# source: https://play.limitlesstcg.com/tournament/6adfaf4022fd412b92a4d7e5/player/nx_nemu/decklist
-# retrieved: 2026-11-26
-# published: 2026-11-13
-# share: 4.9 % des joueurs (111 sur 2244, 20 tournois de 14 jours)
-# win_rate: 51.5 %
-# list: nx_nemu, 2e sur 242 (13-1-0), Umbreon99's Aura Sphere #13: $5 USD + Top 2 FA
-# energy: Lightning pour 75 des 75 joueurs qui la déclarent
+# source: https://play.limitlesstcg.com/tournament/6af46ffc00d53a11f5b91248/player/likounite/decklist
+# retrieved: 2026-11-30
+# published: 2026-11-18
+# share: 4.5 % des joueurs (96 sur 2142, 20 tournois de 14 jours)
+# win_rate: 52.1 %
+# list: likounite, 3e sur 196 (9-1-1), The TCGP Arena Returns #10| £50 Prize Pool
+# energy: Lightning pour 62 des 62 joueurs qui la déclarent
 Energy: Lightning
 2 Magneton A1 98
 2 Oricorio A3 66
@@ -15,10 +15,10 @@ Energy: Lightning
 1 Miraidon ex B3a 19
 1 Giant Cape A2 147
 1 Cyrus A2 150
-2 Copycat B1 225
+1 Pokémon Center Lady A2b 70
+1 Copycat B1 225
 1 Lisia B1 226
 1 Clemont B1a 68
-1 Lucky Ice Pop B2 145
 1 Professor Turo B3a 73
 2 Poké Ball P-A 5
-1 Professor's Research P-A 7
+2 Professor's Research P-A 7

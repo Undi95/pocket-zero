@@ -1,8 +1,8 @@
 # archetype: Mega Altaria ex and PD Espeon
 # site: Game8 (Best Decks Tier List)
 # source: https://game8.co/games/Pokemon-TCG-Pocket/archives/477754
-# retrieved: 2026-10-11
-# published: 2026-09-30
+# retrieved: 2026-11-30
+# published: 2026-11-26
 # tier: S
 Energy: Psychic
 2 Igglybuff A4a 59

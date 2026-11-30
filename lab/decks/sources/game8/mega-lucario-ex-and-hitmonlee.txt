@@ -1,9 +1,9 @@
 # archetype: Mega Lucario ex and Hitmonlee
 # site: Game8 (Best Decks Tier List)
 # source: https://game8.co/games/Pokemon-TCG-Pocket/archives/477754
-# retrieved: 2026-10-11
-# published: 2026-09-30
-# tier: S
+# retrieved: 2026-11-30
+# published: 2026-11-26
+# tier: A+
 Energy: Fighting
 1 Hitmonlee A1 154
 2 Riolu A2 91

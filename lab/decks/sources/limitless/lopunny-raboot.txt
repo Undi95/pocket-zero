@@ -1,12 +1,12 @@
 # archetype: Lopunny Raboot
 # site: Limitless (play.limitlesstcg.com)
-# source: https://play.limitlesstcg.com/tournament/6af7f847b2fccaf0272d1d2b/player/oooakooo/decklist
-# retrieved: 2026-11-26
-# published: 2026-11-14
-# share: 1.6 % des joueurs (36 sur 2244, 20 tournois de 14 jours)
-# win_rate: 42.6 %
-# list: oooakooo, 2e sur 169 (9-3-0), Underground pocket pop up 50$$
-# energy: Psychic pour 28 des 28 joueurs qui la déclarent
+# source: https://play.limitlesstcg.com/tournament/6b076ea8e0b5cca158bbd910/player/khaeruibnum/decklist
+# retrieved: 2026-11-30
+# published: 2026-11-27
+# share: 1.1 % des joueurs (24 sur 2142, 20 tournois de 14 jours)
+# win_rate: 36.5 %
+# list: khaeruibnum, 27e sur 197 (6-3-1), The Dark League Tournament | $50 PRIZE POOL!!!!!
+# energy: Psychic pour 17 des 17 joueurs qui la déclarent
 Energy: Psychic
 2 Buneary A2 137
 2 Lopunny A2 138
@@ -16,7 +16,8 @@ Energy: Psychic
 2 Raboot B2 25
 1 Copycat B1 225
 1 Lisia B1 226
-2 Sightseer B2 150
+1 Sightseer B2 150
+1 Hiking Trail B2b 69
 1 Elegant Cape B3b 65
 1 X Speed P-A 2
 2 Poké Ball P-A 5

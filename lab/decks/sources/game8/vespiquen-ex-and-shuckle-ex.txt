@@ -1,8 +1,8 @@
 # archetype: Vespiquen ex and Shuckle ex
 # site: Game8 (Best Decks Tier List)
 # source: https://game8.co/games/Pokemon-TCG-Pocket/archives/477754
-# retrieved: 2026-10-11
-# published: 2026-09-30
+# retrieved: 2026-11-30
+# published: 2026-11-26
 # tier: A+
 Energy: Grass
 1 Vespiquen A2 18

@@ -1,12 +1,12 @@
 # archetype: Hoopa ex Mega Absol ex
 # site: Limitless (play.limitlesstcg.com)
-# source: https://play.limitlesstcg.com/tournament/6af97dbaee43ef7891475378/player/h1kak1nsqie/decklist
-# retrieved: 2026-11-26
-# published: 2026-11-16
-# share: 7.8 % des joueurs (174 sur 2244, 20 tournois de 14 jours)
-# win_rate: 53.1 %
-# list: h1kak1nsqie, 1e sur 179 (11-1-1), xPabsy Cup #14 - $20
-# energy: Darkness pour 121 des 121 joueurs qui la déclarent
+# source: https://play.limitlesstcg.com/tournament/6afc6869ee43ef7891477155/player/rie_shibata/decklist
+# retrieved: 2026-11-30
+# published: 2026-11-17
+# share: 8.1 % des joueurs (173 sur 2142, 20 tournois de 14 jours)
+# win_rate: 49.1 %
+# list: rie_shibata, 5e sur 145 (9-1-0), 🐧 PGX TOURNAMENT #6【 💰$5 USD + FA ⭐⭐】
+# energy: Darkness pour 97 des 97 joueurs qui la déclarent
 Energy: Darkness
 1 Darkrai ex A2 110
 1 Mega Absol ex B1 151
