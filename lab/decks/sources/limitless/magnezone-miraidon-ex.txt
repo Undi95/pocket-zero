@@ -1,21 +1,21 @@
 # archetype: Magnezone Miraidon ex
 # site: Limitless (play.limitlesstcg.com)
-# source: https://play.limitlesstcg.com/tournament/6af46ffc00d53a11f5b91248/player/likounite/decklist
-# retrieved: 2026-11-30
-# published: 2026-11-18
-# share: 4.5 % des joueurs (96 sur 2142, 20 tournois de 14 jours)
-# win_rate: 52.1 %
-# list: likounite, 3e sur 196 (9-1-1), The TCGP Arena Returns #10| £50 Prize Pool
-# energy: Lightning pour 62 des 62 joueurs qui la déclarent
+# source: https://play.limitlesstcg.com/tournament/6affa0602b9e244e6cee5c62/player/preluxe/decklist
+# retrieved: 2026-12-04
+# published: 2026-11-30
+# share: 4.0 % des joueurs (83 sur 2076, 20 tournois de 14 jours)
+# win_rate: 50.4 %
+# list: preluxe, 2e sur 233 (12-1-0), The TCGP Arena X The Underground #11| Prizing $100
+# energy: Lightning pour 41 des 41 joueurs qui la déclarent
 Energy: Lightning
 2 Magneton A1 98
 2 Oricorio A3 66
 2 Magnemite B1a 24
 2 Magnezone B1a 26
 1 Miraidon ex B3a 19
+1 Sabrina A1 225
 1 Giant Cape A2 147
 1 Cyrus A2 150
-1 Pokémon Center Lady A2b 70
 1 Copycat B1 225
 1 Lisia B1 226
 1 Clemont B1a 68
