@@ -1,12 +1,12 @@
 # archetype: Mega Altaria ex Espeon
 # site: Limitless (play.limitlesstcg.com)
 # source: https://play.limitlesstcg.com/tournament/6b0639bae0b5cca158bbcf0f/player/elsa/decklist
-# retrieved: 2026-12-04
+# retrieved: 2026-12-07
 # published: 2026-11-25
-# share: 6.9 % des joueurs (144 sur 2076, 20 tournois de 14 jours)
-# win_rate: 52.4 %
+# share: 6.9 % des joueurs (124 sur 1807, 20 tournois de 14 jours)
+# win_rate: 50.3 %
 # list: elsa, 5e sur 104 (9-1-0), The Breakfast Club Daily #12-FAs
-# energy: Psychic pour 62 des 63 joueurs qui la déclarent
+# energy: Psychic pour 51 des 51 joueurs qui la déclarent
 Energy: Psychic
 2 Igglybuff A4a 59
 1 Mega Altaria ex B1 102

@@ -1,12 +1,12 @@
 # archetype: Magnezone Miraidon ex
 # site: Limitless (play.limitlesstcg.com)
 # source: https://play.limitlesstcg.com/tournament/6affa0602b9e244e6cee5c62/player/preluxe/decklist
-# retrieved: 2026-12-04
+# retrieved: 2026-12-07
 # published: 2026-11-30
-# share: 4.0 % des joueurs (83 sur 2076, 20 tournois de 14 jours)
-# win_rate: 50.4 %
+# share: 3.9 % des joueurs (71 sur 1807, 20 tournois de 14 jours)
+# win_rate: 49.4 %
 # list: preluxe, 2e sur 233 (12-1-0), The TCGP Arena X The Underground #11| Prizing $100
-# energy: Lightning pour 41 des 41 joueurs qui la déclarent
+# energy: Lightning pour 30 des 30 joueurs qui la déclarent
 Energy: Lightning
 2 Magneton A1 98
 2 Oricorio A3 66

@@ -1,12 +1,12 @@
 # archetype: Hoopa ex Mega Absol ex
 # site: Limitless (play.limitlesstcg.com)
 # source: https://play.limitlesstcg.com/tournament/6affa0602b9e244e6cee5c62/player/douka/decklist
-# retrieved: 2026-12-04
+# retrieved: 2026-12-07
 # published: 2026-11-30
-# share: 7.2 % des joueurs (150 sur 2076, 20 tournois de 14 jours)
-# win_rate: 49.6 %
+# share: 7.3 % des joueurs (132 sur 1807, 20 tournois de 14 jours)
+# win_rate: 47.6 %
 # list: douka, 1e sur 233 (12-1-0), The TCGP Arena X The Underground #11| Prizing $100
-# energy: Darkness pour 55 des 55 joueurs qui la déclarent
+# energy: Darkness pour 45 des 45 joueurs qui la déclarent
 Energy: Darkness
 1 Darkrai ex A2 110
 1 Mega Absol ex B1 151
