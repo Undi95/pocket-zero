@@ -1,27 +1,27 @@
 {
  "archetypes": {
   "Mega Charizard Y ex Entei ex": {
-   "share": 0.0753,
+   "share": 0.0747,
    "decks": [
     "lab/decks/meta/charizard.txt",
     "lab/decks/sources/game8/mega-charizard-y-ex-and-entei-ex.txt"
    ]
   },
   "Mega Lucario ex": {
-   "share": 0.0427,
+   "share": 0.0436,
    "decks": [
     "lab/decks/meta/lucario.txt",
     "lab/decks/sources/game8/mega-lucario-ex-and-hitmonlee.txt"
    ]
   },
   "Suicune ex Baxcalibur": {
-   "share": 0.0326,
+   "share": 0.0328,
    "decks": [
     "lab/decks/meta/suicune.txt"
    ]
   },
   "Miraidon ex Magnezone": {
-   "share": 0.0284,
+   "share": 0.0282,
    "decks": [
     "lab/decks/meta/magnezone.txt",
     "lab/decks/sources/game8/miraidon-ex-and-cb-magnezone.txt",
@@ -29,33 +29,33 @@
    ]
   },
   "Hydreigon Mega Absol ex": {
-   "share": 0.0276,
+   "share": 0.0274,
    "decks": [
     "lab/decks/meta/hydreigon.txt",
     "lab/decks/sources/game8/mega-absol-ex-and-hydreigon.txt"
    ]
   },
   "Dedenne ex Oricorio": {
-   "share": 0.023,
+   "share": 0.0232,
    "decks": [
     "lab/decks/meta/dedenne.txt"
    ]
   },
   "Entei ex Charizard": {
-   "share": 0.0226,
+   "share": 0.0228,
    "decks": [
     "lab/decks/meta/charizard.txt"
    ]
   },
   "Dragonair Mega Rayquaza ex": {
-   "share": 0.0226,
+   "share": 0.0224,
    "decks": [
     "lab/decks/meta/rayquaza.txt",
     "lab/decks/sources/limitless/dragonair-mega-rayquaza-ex.txt"
    ]
   },
   "Hoopa ex Darkrai ex": {
-   "share": 0.0209,
+   "share": 0.0208,
    "decks": [
     "lab/decks/meta/hoopa.txt",
     "lab/decks/sources/game8/hoopa-ex-and-darkrai-ex.txt",
@@ -63,21 +63,21 @@
    ]
   },
   "Vespiquen ex Teal Mask Ogerpon ex": {
-   "share": 0.0201,
+   "share": 0.0199,
    "decks": [
     "lab/decks/meta/vespiquen.txt",
     "lab/decks/sources/game8/vespiquen-ex-and-shuckle-ex.txt"
    ]
   },
   "Mega Altaria ex Greninja": {
-   "share": 0.0184,
+   "share": 0.0183,
    "decks": [
     "lab/decks/meta/altaria-greninja.txt",
     "lab/decks/sources/limitless/mega-altaria-ex-greninja.txt"
    ]
   },
   "Mega Altaria ex Espeon": {
-   "share": 0.0163,
+   "share": 0.0162,
    "decks": [
     "lab/decks/meta/altaria.txt",
     "lab/decks/sources/game8/mega-altaria-ex-and-pd-espeon.txt",
@@ -85,7 +85,7 @@
    ]
   },
   "Greninja": {
-   "share": 0.0151,
+   "share": 0.0154,
    "decks": [
     "lab/decks/meta/altaria-greninja.txt",
     "lab/decks/meta/sceptile-greninja.txt",
@@ -93,22 +93,28 @@
    ]
   },
   "Mega Manectric ex": {
-   "share": 0.0146,
+   "share": 0.0145,
    "decks": [
     "lab/decks/meta/manectric.txt"
    ]
   },
   "Dragonair": {
-   "share": 0.013,
+   "share": 0.0129,
    "decks": [
     "lab/decks/meta/rayquaza.txt",
     "lab/decks/sources/limitless/dragonair-mega-rayquaza-ex.txt"
    ]
   },
   "Mega Sceptile ex Greninja": {
-   "share": 0.013,
+   "share": 0.0129,
    "decks": [
     "lab/decks/meta/sceptile-greninja.txt"
+   ]
+  },
+  "Mega Absol ex Umbreon": {
+   "share": 0.0129,
+   "decks": [
+    "lab/decks/sources/limitless/umbreon-ex-umbreon.txt"
    ]
   },
   "Baxcalibur": {
@@ -118,19 +124,19 @@
    ]
   },
   "Suicune ex": {
-   "share": 0.0117,
+   "share": 0.0116,
    "decks": [
     "lab/decks/meta/suicune.txt"
    ]
   },
   "Mega Sceptile ex Butterfree": {
-   "share": 0.0096,
+   "share": 0.01,
    "decks": [
     "lab/decks/meta/butterfree.txt"
    ]
   },
   "Mega Blaziken ex": {
-   "share": 0.0088,
+   "share": 0.0091,
    "decks": [
     "lab/decks/meta/blaziken.txt"
    ]
@@ -146,12 +152,18 @@
    ]
   },
   "Hoopa ex Mega Absol ex": {
-   "share": 0.0063,
+   "share": 0.0062,
    "decks": [
     "lab/decks/meta/hoopa.txt",
     "lab/decks/meta/weezing.txt",
     "lab/decks/sources/game8/hoopa-ex-and-darkrai-ex.txt",
     "lab/decks/sources/limitless/hoopa-ex-mega-absol-ex.txt"
+   ]
+  },
+  "Umbreon ex": {
+   "share": 0.0062,
+   "decks": [
+    "lab/decks/sources/limitless/umbreon-ex-umbreon.txt"
    ]
   },
   "Mega Sceptile ex": {
@@ -183,18 +195,18 @@
     "lab/decks/meta/flygon.txt"
    ]
   },
+  "Indeedee ex": {
+   "share": 0.0037,
+   "decks": [
+    "lab/decks/meta/dedenne.txt"
+   ]
+  },
   "Darkrai ex": {
-   "share": 0.0038,
+   "share": 0.0037,
    "decks": [
     "lab/decks/meta/hoopa.txt",
     "lab/decks/sources/game8/hoopa-ex-and-darkrai-ex.txt",
     "lab/decks/sources/limitless/hoopa-ex-mega-absol-ex.txt"
-   ]
-  },
-  "Indeedee ex": {
-   "share": 0.0033,
-   "decks": [
-    "lab/decks/meta/dedenne.txt"
    ]
   },
   "Dedenne ex": {
@@ -238,7 +250,7 @@
    ]
   },
   "Vespiquen ex": {
-   "share": 0.0013,
+   "share": 0.0012,
    "decks": [
     "lab/decks/meta/vespiquen.txt",
     "lab/decks/sources/game8/vespiquen-ex-and-shuckle-ex.txt"
@@ -252,7 +264,8 @@
     "lab/decks/meta/weezing.txt",
     "lab/decks/sources/game8/hoopa-ex-and-darkrai-ex.txt",
     "lab/decks/sources/game8/mega-absol-ex-and-hydreigon.txt",
-    "lab/decks/sources/limitless/hoopa-ex-mega-absol-ex.txt"
+    "lab/decks/sources/limitless/hoopa-ex-mega-absol-ex.txt",
+    "lab/decks/sources/limitless/umbreon-ex-umbreon.txt"
    ]
   },
   "Mega Rayquaza ex": {
@@ -260,6 +273,12 @@
    "decks": [
     "lab/decks/meta/rayquaza.txt",
     "lab/decks/sources/limitless/dragonair-mega-rayquaza-ex.txt"
+   ]
+  },
+  "Umbreon": {
+   "share": 0.0004,
+   "decks": [
+    "lab/decks/sources/limitless/umbreon-ex-umbreon.txt"
    ]
   },
   "Oricorio": {
@@ -333,7 +352,6 @@
   "Dragonair Giratina ex",
   "Mega Greninja ex",
   "Mega Skarmory ex",
-  "Mega Absol ex Umbreon",
   "Fuecoco ex",
   "Mega Venusaur ex",
   "Mega Sharpedo ex",
@@ -342,12 +360,11 @@
   "Mega Sableye ex Umbreon",
   "Greninja Mega Absol ex",
   "Jolteon ex",
-  "Paldean Clodsire",
   "Giratina ex Indeedee ex",
+  "Paldean Clodsire",
   "Alolan Exeggutor ex",
   "Lycanroc ex",
   "Gengar",
-  "Umbreon ex",
   "Zoroark ex",
   "Alolan Ninetales ex",
   "Giratina ex",
@@ -363,6 +380,8 @@
   "Pikachu ex Oricorio",
   "Solgaleo ex",
   "Milotic ex Eevee ex",
-  "Magnezone ex"
+  "Magnezone ex",
+  "Mega Pidgeot ex",
+  "Mega Dragonite ex"
  ]
 }

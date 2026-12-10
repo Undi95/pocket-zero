@@ -1,24 +1,23 @@
 # archetype: Mega Altaria ex Espeon
 # site: Limitless (play.limitlesstcg.com)
-# source: https://play.limitlesstcg.com/tournament/6b0639bae0b5cca158bbcf0f/player/elsa/decklist
-# retrieved: 2026-12-07
-# published: 2026-11-25
-# share: 6.9 % des joueurs (124 sur 1807, 20 tournois de 14 jours)
-# win_rate: 50.3 %
-# list: elsa, 5e sur 104 (9-1-0), The Breakfast Club Daily #12-FAs
-# energy: Psychic pour 51 des 51 joueurs qui la déclarent
+# source: https://play.limitlesstcg.com/tournament/6b0aa03ae0b5cca158bbf6bc/player/frostbill/decklist
+# retrieved: 2026-12-10
+# published: 2026-11-28
+# share: 7.1 % des joueurs (113 sur 1589, 20 tournois de 14 jours)
+# win_rate: 50.7 %
+# list: frostbill, 1e sur 92 (10-2-0), Underground Pocket Pop Up | $20
+# energy: Psychic pour 52 des 52 joueurs qui la déclarent
 Energy: Psychic
-2 Igglybuff A4a 59
+1 Igglybuff A4a 59
 1 Mega Altaria ex B1 102
 2 Eevee B1 184
-1 Swablu B1 196
+2 Swablu B1 196
 2 Darkrai B2b 40
 2 Espeon B3a 20
 1 Sabrina A1 225
-1 Cyrus A2 150
-1 Copycat B1 225
-1 Lisia B1 226
+2 Copycat B1 225
 1 Training Area B2 153
 1 Field Blower B3 147
+1 Small Balloon B3b 64
 2 Poké Ball P-A 5
 2 Professor's Research P-A 7

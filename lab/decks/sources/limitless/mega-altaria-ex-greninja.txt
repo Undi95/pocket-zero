@@ -1,12 +1,12 @@
 # archetype: Mega Altaria ex Greninja
 # site: Limitless (play.limitlesstcg.com)
-# source: https://play.limitlesstcg.com/tournament/6b0639bae0b5cca158bbcf0f/player/normo360/decklist
-# retrieved: 2026-12-07
-# published: 2026-11-25
-# share: 3.8 % des joueurs (69 sur 1807, 20 tournois de 14 jours)
-# win_rate: 54.1 %
-# list: normo360, 1e sur 104 (10-1-1), The Breakfast Club Daily #12-FAs
-# energy: Psychic pour 24 des 25 joueurs qui la déclarent
+# source: https://play.limitlesstcg.com/tournament/6afa79b5ee43ef7891475eee/player/preluxe/decklist
+# retrieved: 2026-12-10
+# published: 2026-12-04
+# share: 3.7 % des joueurs (58 sur 1589, 20 tournois de 14 jours)
+# win_rate: 49.1 %
+# list: preluxe, 5e sur 116 (8-1-0), Umbreon99's Aura Sphere #15: $10 USD + Top 2 FA
+# energy: Psychic pour 26 des 27 joueurs qui la déclarent
 Energy: Psychic
 2 Froakie A1 87
 2 Greninja A1 89

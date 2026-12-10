@@ -1,10 +1,10 @@
 # archetype: Dragonair Mega Rayquaza ex
 # site: Limitless (play.limitlesstcg.com)
 # source: https://play.limitlesstcg.com/tournament/6affa0602b9e244e6cee5c62/player/fai95fai95/decklist
-# retrieved: 2026-12-07
+# retrieved: 2026-12-10
 # published: 2026-11-30
-# share: 1.3 % des joueurs (23 sur 1807, 20 tournois de 14 jours)
-# win_rate: 46.9 %
+# share: 1.4 % des joueurs (22 sur 1589, 20 tournois de 14 jours)
+# win_rate: 48.3 %
 # list: fai95fai95, 3e sur 233 (10-2-0), The TCGP Arena X The Underground #11| Prizing $100
 # energy: Fire, Lightning pour 10 des 10 joueurs qui la déclarent
 Energy: Fire, Lightning

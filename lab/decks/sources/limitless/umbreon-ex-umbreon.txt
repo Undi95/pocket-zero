@@ -1,0 +1,25 @@
+# archetype: Umbreon ex Umbreon
+# site: Limitless (play.limitlesstcg.com)
+# source: https://play.limitlesstcg.com/tournament/6b0b59b5e0b5cca158bbfd14/player/snub/decklist
+# retrieved: 2026-12-10
+# published: 2026-11-29
+# share: 1.0 % des joueurs (16 sur 1589, 20 tournois de 14 jours)
+# win_rate: 38.8 %
+# list: snub, 10e sur 71 (4-1-2), The Breakfast Club Late Night-FA +TBA
+# energy: Darkness pour 11 des 11 joueurs qui la déclarent
+Energy: Darkness
+2 Umbreon A3b 43
+1 Umbreon ex A4 112
+1 Absol A4 120
+1 Mega Absol ex B1 151
+2 Eevee B1 184
+1 Bombirdier B3 115
+1 Sabrina A1 225
+1 Pokémon Center Lady A2b 70
+1 Copycat B1 225
+1 Lucky Ice Pop B2 145
+1 Field Blower B3 147
+1 Elegant Cape B3b 65
+2 Deceptive Needle B4 148
+2 Poké Ball P-A 5
+2 Professor's Research P-A 7

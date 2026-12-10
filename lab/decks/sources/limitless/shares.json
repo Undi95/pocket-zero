@@ -1,540 +1,535 @@
 {
  "site": "Limitless (play.limitlesstcg.com)",
  "source": "https://play.limitlesstcg.com/api/tournaments?game=POCKET",
- "retrieved": "2026-12-07",
+ "retrieved": "2026-12-10",
  "days": 14,
  "tournaments": 20,
- "players": 1807,
+ "players": 1589,
  "shares": {
   "Mega Charizard Y ex Entei ex": {
-   "share": 0.0941,
-   "players": 170,
-   "win_rate": 0.457
-  },
-  "Hoopa ex Mega Absol ex": {
-   "share": 0.073,
-   "players": 132,
-   "win_rate": 0.476
+   "share": 0.0938,
+   "players": 149,
+   "win_rate": 0.45
   },
   "Mega Altaria ex Espeon": {
-   "share": 0.0686,
-   "players": 124,
-   "win_rate": 0.503
+   "share": 0.0711,
+   "players": 113,
+   "win_rate": 0.507
   },
   "Suicune ex Baxcalibur": {
-   "share": 0.0559,
-   "players": 101,
-   "win_rate": 0.47
+   "share": 0.0686,
+   "players": 109,
+   "win_rate": 0.495
+  },
+  "Hoopa ex Mega Absol ex": {
+   "share": 0.0623,
+   "players": 99,
+   "win_rate": 0.45
   },
   "Entei ex Charizard": {
-   "share": 0.0553,
-   "players": 100,
-   "win_rate": 0.537
+   "share": 0.0579,
+   "players": 92,
+   "win_rate": 0.503
   },
   "Magnezone Miraidon ex": {
-   "share": 0.0393,
-   "players": 71,
-   "win_rate": 0.494
+   "share": 0.0415,
+   "players": 66,
+   "win_rate": 0.511
   },
   "Mega Altaria ex Greninja": {
-   "share": 0.0382,
-   "players": 69,
-   "win_rate": 0.541
-  },
-  "Hydreigon Mega Absol ex": {
-   "share": 0.0338,
-   "players": 61,
-   "win_rate": 0.496
+   "share": 0.0365,
+   "players": 58,
+   "win_rate": 0.491
   },
   "Dedenne ex Indeedee ex": {
-   "share": 0.0288,
+   "share": 0.0365,
+   "players": 58,
+   "win_rate": 0.531
+  },
+  "Hydreigon Mega Absol ex": {
+   "share": 0.0327,
    "players": 52,
-   "win_rate": 0.508
+   "win_rate": 0.462
   },
   "Vespiquen ex Shuckle ex": {
-   "share": 0.026,
-   "players": 47,
-   "win_rate": 0.524
-  },
-  "Hoopa ex Mega Sableye ex": {
-   "share": 0.0243,
-   "players": 44,
-   "win_rate": 0.521
+   "share": 0.0321,
+   "players": 51,
+   "win_rate": 0.537
   },
   "Mega Lucario ex Lucario": {
-   "share": 0.0199,
-   "players": 36,
-   "win_rate": 0.512
+   "share": 0.0283,
+   "players": 45,
+   "win_rate": 0.539
+  },
+  "Hoopa ex Mega Sableye ex": {
+   "share": 0.0252,
+   "players": 40,
+   "win_rate": 0.532
   },
   "Mega Greninja ex Greninja ex": {
-   "share": 0.0194,
-   "players": 35,
-   "win_rate": 0.443
-  },
-  "Chien-Pao ex Baxcalibur": {
-   "share": 0.0172,
-   "players": 31,
-   "win_rate": 0.39
-  },
-  "Greninja ex Mega Greninja ex": {
-   "share": 0.0149,
-   "players": 27,
-   "win_rate": 0.46
-  },
-  "Mega Mewtwo X ex Mega Diancie ex": {
-   "share": 0.0144,
-   "players": 26,
-   "win_rate": 0.574
-  },
-  "Umbreon Hydreigon": {
-   "share": 0.0133,
-   "players": 24,
-   "win_rate": 0.331
-  },
-  "Mega Sceptile ex Greninja": {
-   "share": 0.0127,
-   "players": 23,
-   "win_rate": 0.422
+   "share": 0.0201,
+   "players": 32,
+   "win_rate": 0.463
   },
   "Dragonair Mega Rayquaza ex": {
-   "share": 0.0127,
-   "players": 23,
-   "win_rate": 0.469
-  },
-  "Hydreigon Mega Sableye ex": {
-   "share": 0.0122,
+   "share": 0.0138,
    "players": 22,
    "win_rate": 0.483
   },
-  "Umbreon ex Umbreon": {
-   "share": 0.0111,
+  "Hydreigon Mega Sableye ex": {
+   "share": 0.0126,
    "players": 20,
-   "win_rate": 0.463
+   "win_rate": 0.419
   },
-  "Mega Greninja ex Greninja": {
-   "share": 0.0105,
+  "Umbreon Hydreigon": {
+   "share": 0.0126,
+   "players": 20,
+   "win_rate": 0.373
+  },
+  "Greninja ex Mega Greninja ex": {
+   "share": 0.0126,
+   "players": 20,
+   "win_rate": 0.476
+  },
+  "Mega Sceptile ex Greninja": {
+   "share": 0.012,
    "players": 19,
-   "win_rate": 0.349
+   "win_rate": 0.464
   },
-  "Entei ex": {
-   "share": 0.0105,
-   "players": 19,
-   "win_rate": 0.339
-  },
-  "Milotic ex Eevee ex": {
-   "share": 0.01,
-   "players": 18,
-   "win_rate": 0.442
-  },
-  "Ho-Oh ex Charizard": {
-   "share": 0.0094,
+  "Mega Mewtwo X ex Mega Diancie ex": {
+   "share": 0.0107,
    "players": 17,
-   "win_rate": 0.448
-  },
-  "Mega Skarmory ex Mantyke": {
-   "share": 0.0089,
-   "players": 16,
-   "win_rate": 0.404
-  },
-  "Giratina ex Dragonair": {
-   "share": 0.0089,
-   "players": 16,
-   "win_rate": 0.37
-  },
-  "Pikachu ex Pawmot": {
-   "share": 0.0083,
-   "players": 15,
-   "win_rate": 0.333
-  },
-  "Mega Manectric ex Heliolisk": {
-   "share": 0.0083,
-   "players": 15,
-   "win_rate": 0.495
-  },
-  "Giratina ex Darkrai ex": {
-   "share": 0.0072,
-   "players": 13,
-   "win_rate": 0.408
-  },
-  "Mimikyu ex Greninja": {
-   "share": 0.0066,
-   "players": 12,
-   "win_rate": 0.43
-  },
-  "Miraidon ex Magnezone": {
-   "share": 0.0066,
-   "players": 12,
-   "win_rate": 0.521
+   "win_rate": 0.578
   },
   "Mega Sharpedo ex Chien-Pao ex": {
-   "share": 0.0061,
-   "players": 11,
-   "win_rate": 0.366
+   "share": 0.0107,
+   "players": 17,
+   "win_rate": 0.412
   },
-  "Mega Dragonite ex Dragonite": {
-   "share": 0.0055,
-   "players": 10,
-   "win_rate": 0.356
+  "Chien-Pao ex Baxcalibur": {
+   "share": 0.0101,
+   "players": 16,
+   "win_rate": 0.4
   },
-  "Umbreon Mega Sableye ex": {
-   "share": 0.0055,
-   "players": 10,
-   "win_rate": 0.5
+  "Umbreon ex Umbreon": {
+   "share": 0.0101,
+   "players": 16,
+   "win_rate": 0.388
   },
-  "Lopunny Raboot": {
-   "share": 0.0055,
-   "players": 10,
-   "win_rate": 0.5
+  "Mega Greninja ex Greninja": {
+   "share": 0.0101,
+   "players": 16,
+   "win_rate": 0.466
   },
-  "Hoopa ex Greninja": {
-   "share": 0.0055,
-   "players": 10,
-   "win_rate": 0.409
+  "Mega Manectric ex Heliolisk": {
+   "share": 0.0082,
+   "players": 13,
+   "win_rate": 0.482
   },
-  "Mega Rayquaza ex Dragonair": {
-   "share": 0.005,
-   "players": 9,
+  "Ho-Oh ex Charizard": {
+   "share": 0.0082,
+   "players": 13,
+   "win_rate": 0.443
+  },
+  "Entei ex": {
+   "share": 0.0076,
+   "players": 12,
    "win_rate": 0.375
   },
-  "Mega Tyranitar ex": {
-   "share": 0.005,
-   "players": 9,
-   "win_rate": 0.593
+  "Hoopa ex Greninja": {
+   "share": 0.0076,
+   "players": 12,
+   "win_rate": 0.418
+  },
+  "Milotic ex Eevee ex": {
+   "share": 0.0069,
+   "players": 11,
+   "win_rate": 0.377
+  },
+  "Lopunny Raboot": {
+   "share": 0.0069,
+   "players": 11,
+   "win_rate": 0.464
+  },
+  "Mega Rayquaza ex Dragonair": {
+   "share": 0.0063,
+   "players": 10,
+   "win_rate": 0.366
+  },
+  "Mimikyu ex Greninja": {
+   "share": 0.0063,
+   "players": 10,
+   "win_rate": 0.415
+  },
+  "Mega Skarmory ex Mantyke": {
+   "share": 0.0063,
+   "players": 10,
+   "win_rate": 0.408
   },
   "Mega Lucario ex Greninja": {
-   "share": 0.0044,
+   "share": 0.005,
    "players": 8,
-   "win_rate": 0.618
+   "win_rate": 0.658
   },
-  "Blastoise Lapras": {
-   "share": 0.0044,
+  "Mega Mewtwo X ex Mew ex": {
+   "share": 0.005,
    "players": 8,
-   "win_rate": 0.596
+   "win_rate": 0.3
+  },
+  "Pikachu ex Pawmot": {
+   "share": 0.005,
+   "players": 8,
+   "win_rate": 0.222
+  },
+  "Giratina ex Darkrai ex": {
+   "share": 0.005,
+   "players": 8,
+   "win_rate": 0.324
+  },
+  "Giratina ex Dragonair": {
+   "share": 0.005,
+   "players": 8,
+   "win_rate": 0.182
+  },
+  "Mega Diancie ex Carbink": {
+   "share": 0.005,
+   "players": 8,
+   "win_rate": 0.564
+  },
+  "Umbreon Greninja": {
+   "share": 0.005,
+   "players": 8,
+   "win_rate": 0.49
+  },
+  "Mega Dragonite ex Dragonite": {
+   "share": 0.0044,
+   "players": 7,
+   "win_rate": 0.419
   },
   "Umbreon Mega Absol ex": {
    "share": 0.0044,
-   "players": 8,
-   "win_rate": 0.543
-  },
-  "Mega Gardevoir ex Mega Mewtwo Y ex": {
-   "share": 0.0044,
-   "players": 8,
-   "win_rate": 0.297
-  },
-  "Mega Diancie ex Carbink": {
-   "share": 0.0044,
-   "players": 8,
-   "win_rate": 0.491
-  },
-  "Mega Greninja ex Suicune ex": {
-   "share": 0.0039,
    "players": 7,
-   "win_rate": 0.409
-  },
-  "Pidgeot Umbreon": {
-   "share": 0.0033,
-   "players": 6,
-   "win_rate": 0.27
-  },
-  "Azumarill Lopunny": {
-   "share": 0.0033,
-   "players": 6,
-   "win_rate": 0.329
-  },
-  "Magnezone ex Magnezone": {
-   "share": 0.0033,
-   "players": 6,
-   "win_rate": 0.514
-  },
-  "Mega Tyranitar ex Chingling": {
-   "share": 0.0033,
-   "players": 6,
-   "win_rate": 0.37
-  },
-  "Mega Sharpedo ex Gyarados": {
-   "share": 0.0033,
-   "players": 6,
    "win_rate": 0.526
   },
-  "Mega Mewtwo X ex Mew ex": {
-   "share": 0.0028,
-   "players": 5,
-   "win_rate": 0.35
+  "Mega Tyranitar ex": {
+   "share": 0.0044,
+   "players": 7,
+   "win_rate": 0.545
   },
-  "Suicune ex Blastoise": {
-   "share": 0.0028,
-   "players": 5,
-   "win_rate": 0.4
+  "Blastoise Lapras": {
+   "share": 0.0038,
+   "players": 6,
+   "win_rate": 0.616
   },
-  "Mega Blaziken ex": {
-   "share": 0.0028,
-   "players": 5,
-   "win_rate": 0.54
-  },
-  "Giratina ex Mega Mewtwo Y ex": {
-   "share": 0.0028,
-   "players": 5,
-   "win_rate": 0.417
-  },
-  "Pikachu ex Dedenne ex": {
-   "share": 0.0022,
-   "players": 4,
-   "win_rate": 0.435
+  "Miraidon ex Magnezone": {
+   "share": 0.0038,
+   "players": 6,
+   "win_rate": 0.574
   },
   "Giratina ex Indeedee ex": {
-   "share": 0.0022,
-   "players": 4,
-   "win_rate": 0.597
+   "share": 0.0031,
+   "players": 5,
+   "win_rate": 0.544
   },
-  "Team Rocket's Raticate ex Alolan Ninetales ex": {
-   "share": 0.0022,
-   "players": 4,
-   "win_rate": 0.385
+  "Pidgeot Umbreon": {
+   "share": 0.0031,
+   "players": 5,
+   "win_rate": 0.321
   },
   "Greninja Giratina ex": {
-   "share": 0.0022,
-   "players": 4,
-   "win_rate": 0.679
+   "share": 0.0031,
+   "players": 5,
+   "win_rate": 0.691
   },
-  "Mega Mewtwo Y ex Mega Diancie ex": {
-   "share": 0.0022,
-   "players": 4,
-   "win_rate": 0.174
+  "Azumarill Lopunny": {
+   "share": 0.0031,
+   "players": 5,
+   "win_rate": 0.329
   },
-  "Mega Tyranitar ex Tyranitar": {
-   "share": 0.0022,
-   "players": 4,
-   "win_rate": 0.5
+  "Mega Blaziken ex": {
+   "share": 0.0031,
+   "players": 5,
+   "win_rate": 0.519
   },
-  "Butterfree Mega Sceptile ex": {
-   "share": 0.0022,
-   "players": 4,
-   "win_rate": 0.333
+  "Mega Tyranitar ex Chingling": {
+   "share": 0.0031,
+   "players": 5,
+   "win_rate": 0.442
   },
-  "Mega Blaziken ex Greninja": {
-   "share": 0.0022,
-   "players": 4,
-   "win_rate": 0.629
-  },
-  "Gengar ex Mega Gardevoir ex": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.111
-  },
-  "Greninja Mega Absol ex": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.312
-  },
-  "Hoopa ex Hydreigon": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.556
-  },
-  "Vespiquen ex Teal Mask Ogerpon ex": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.583
-  },
-  "Mega Diancie ex Mimikyu ex": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.575
-  },
-  "Mega Gardevoir ex Gardevoir": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.333
-  },
-  "Jolteon ex Oricorio": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.333
-  },
-  "Lycanroc ex Rampardos": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.273
-  },
-  "Greninja Mega Mewtwo X ex": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.467
-  },
-  "Charizard ex Entei ex": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.528
-  },
-  "Mega Charizard X ex Charizard": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.48
-  },
-  "Mega Mewtwo Y ex Giratina ex": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.375
-  },
-  "Mega Mewtwo Y ex Mew ex": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.25
-  },
-  "Growlithe Magby": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.111
-  },
-  "Lycanroc ex Aerodactyl ex": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.176
-  },
-  "Dedenne ex Pikachu ex": {
-   "share": 0.0017,
-   "players": 3,
-   "win_rate": 0.5
+  "Mega Gardevoir ex Mega Mewtwo Y ex": {
+   "share": 0.0031,
+   "players": 5,
+   "win_rate": 0.389
   },
   "Mega Venusaur ex Venusaur": {
    "share": 0.0006,
    "players": 1,
    "win_rate": 0.5
   },
+  "Team Rocket's Raticate ex Alolan Ninetales ex": {
+   "share": 0.0025,
+   "players": 4,
+   "win_rate": 0.385
+  },
+  "Umbreon Mega Sableye ex": {
+   "share": 0.0025,
+   "players": 4,
+   "win_rate": 0.45
+  },
+  "Gengar ex Mega Gardevoir ex": {
+   "share": 0.0025,
+   "players": 4,
+   "win_rate": 0.214
+  },
+  "Mega Diancie ex Mimikyu ex": {
+   "share": 0.0025,
+   "players": 4,
+   "win_rate": 0.607
+  },
+  "Mega Mewtwo Y ex Mega Diancie ex": {
+   "share": 0.0025,
+   "players": 4,
+   "win_rate": 0.053
+  },
+  "Mega Gardevoir ex Gardevoir": {
+   "share": 0.0025,
+   "players": 4,
+   "win_rate": 0.294
+  },
+  "Charizard ex Entei ex": {
+   "share": 0.0025,
+   "players": 4,
+   "win_rate": 0.521
+  },
+  "Greninja Mega Mewtwo X ex": {
+   "share": 0.0025,
+   "players": 4,
+   "win_rate": 0.524
+  },
+  "Magnezone ex Magnezone": {
+   "share": 0.0025,
+   "players": 4,
+   "win_rate": 0.478
+  },
+  "Jolteon ex Oricorio": {
+   "share": 0.0025,
+   "players": 4,
+   "win_rate": 0.389
+  },
+  "Mega Tyranitar ex Tyranitar": {
+   "share": 0.0025,
+   "players": 4,
+   "win_rate": 0.368
+  },
+  "Mega Charizard X ex Charizard": {
+   "share": 0.0025,
+   "players": 4,
+   "win_rate": 0.444
+  },
+  "Vespiquen ex Teal Mask Ogerpon ex": {
+   "share": 0.0019,
+   "players": 3,
+   "win_rate": 0.583
+  },
+  "Suicune ex Blastoise": {
+   "share": 0.0019,
+   "players": 3,
+   "win_rate": 0.231
+  },
+  "Mega Sharpedo ex Gyarados": {
+   "share": 0.0019,
+   "players": 3,
+   "win_rate": 0.5
+  },
+  "Giratina ex Mega Mewtwo Y ex": {
+   "share": 0.0019,
+   "players": 3,
+   "win_rate": 0.375
+  },
+  "Butterfree Mega Sceptile ex": {
+   "share": 0.0019,
+   "players": 3,
+   "win_rate": 0.417
+  },
+  "Mega Greninja ex Suicune ex": {
+   "share": 0.0019,
+   "players": 3,
+   "win_rate": 0.575
+  },
+  "Mega Blaziken ex Greninja": {
+   "share": 0.0019,
+   "players": 3,
+   "win_rate": 0.591
+  },
+  "Mega Pinsir ex Mantyke": {
+   "share": 0.0019,
+   "players": 3,
+   "win_rate": 0.611
+  },
+  "Lycanroc ex Aerodactyl ex": {
+   "share": 0.0019,
+   "players": 3,
+   "win_rate": 0.176
+  },
+  "Umbreon ex Greninja": {
+   "share": 0.0019,
+   "players": 3,
+   "win_rate": 0.364
+  },
+  "Vespiquen Ribombee": {
+   "share": 0.0019,
+   "players": 3,
+   "win_rate": 0.267
+  },
+  "Melmetal Mega Skarmory ex": {
+   "share": 0.0019,
+   "players": 3,
+   "win_rate": 0.158
+  },
+  "Magnezone ex Pikachu ex": {
+   "share": 0.0019,
+   "players": 3,
+   "win_rate": 0.364
+  },
   "Alolan Exeggutor ex Alolan Exeggutor": {
-   "share": 0.0011,
+   "share": 0.0013,
    "players": 2,
    "win_rate": 0.143
   },
-  "Wigglytuff ex Igglybuff": {
-   "share": 0.0011,
+  "Pikachu ex Dedenne ex": {
+   "share": 0.0013,
    "players": 2,
-   "win_rate": 0.417
+   "win_rate": 0.5
   },
   "Magnezone Greninja": {
-   "share": 0.0011,
+   "share": 0.0013,
+   "players": 2,
+   "win_rate": 0.5
+  },
+  "Mega Blaziken ex Castform Sunny Form": {
+   "share": 0.0013,
+   "players": 2,
+   "win_rate": 0.455
+  },
+  "Hoopa ex Hydreigon": {
+   "share": 0.0013,
    "players": 2,
    "win_rate": 0.5
   },
   "Whimsicott ex Ariados": {
-   "share": 0.0011,
+   "share": 0.0013,
    "players": 2,
    "win_rate": 0.333
   },
-  "Porygon-Z Hisuian Zoroark ex": {
-   "share": 0.0011,
+  "Flareon ex Charizard": {
+   "share": 0.0013,
    "players": 2,
-   "win_rate": 0.0
+   "win_rate": 0.25
+  },
+  "Mega Tyranitar ex Morpeko": {
+   "share": 0.0013,
+   "players": 2,
+   "win_rate": 0.273
+  },
+  "Lycanroc ex Rampardos": {
+   "share": 0.0013,
+   "players": 2,
+   "win_rate": 0.286
   },
   "Mega Manectric ex Zeraora": {
-   "share": 0.0011,
+   "share": 0.0013,
    "players": 2,
    "win_rate": 0.1
   },
   "Mega Lucario ex Igglybuff": {
-   "share": 0.0011,
+   "share": 0.0013,
    "players": 2,
    "win_rate": 0.406
   },
-  "Mega Mewtwo X ex": {
-   "share": 0.0011,
+  "Porygon-Z Hisuian Zoroark ex": {
+   "share": 0.0013,
+   "players": 2,
+   "win_rate": 0.0
+  },
+  "Espeon ex Sylveon ex": {
+   "share": 0.0013,
    "players": 2,
    "win_rate": 0.167
-  },
-  "Flygon ex": {
-   "share": 0.0011,
-   "players": 2,
-   "win_rate": 0.167
-  },
-  "Flareon ex Charizard": {
-   "share": 0.0011,
-   "players": 2,
-   "win_rate": 0.25
   },
   "Alolan Exeggutor ex Ribombee": {
-   "share": 0.0011,
+   "share": 0.0013,
    "players": 2,
    "win_rate": 0.417
   },
   "Dedenne ex Chingling": {
-   "share": 0.0011,
+   "share": 0.0013,
    "players": 2,
    "win_rate": 0.444
   },
-  "Espeon ex Sylveon ex": {
-   "share": 0.0011,
-   "players": 2,
-   "win_rate": 0.167
-  },
-  "Vaporeon ex Greninja ex": {
-   "share": 0.0011,
-   "players": 2,
-   "win_rate": 0.467
-  },
-  "Umbreon ex Gengar": {
-   "share": 0.0011,
-   "players": 2,
-   "win_rate": 0.417
-  },
-  "Vespiquen Ribombee": {
-   "share": 0.0011,
-   "players": 2,
-   "win_rate": 0.462
-  },
-  "Mega Altaria ex Indeedee ex": {
-   "share": 0.0011,
-   "players": 2,
-   "win_rate": 0.4
-  },
-  "Paldean Clodsire Koraidon ex": {
-   "share": 0.0011,
-   "players": 2,
-   "win_rate": 0.611
-  },
-  "Melmetal Mega Skarmory ex": {
-   "share": 0.0011,
-   "players": 2,
-   "win_rate": 0.353
-  },
-  "Mega Charizard X ex Entei ex": {
-   "share": 0.0011,
-   "players": 2,
-   "win_rate": 0.591
-  },
-  "Mega Pinsir ex Mantyke": {
-   "share": 0.0011,
-   "players": 2,
-   "win_rate": 0.286
-  },
   "Alolan Ninetales ex Blastoise": {
-   "share": 0.0011,
+   "share": 0.0013,
    "players": 2,
    "win_rate": 0.542
   },
-  "Umbreon ex Greninja": {
-   "share": 0.0011,
+  "Mega Mewtwo Y ex Mew ex": {
+   "share": 0.0013,
    "players": 2,
-   "win_rate": 0.0
+   "win_rate": 0.167
   },
   "Galvantula Pawmot": {
-   "share": 0.0011,
+   "share": 0.0013,
    "players": 2,
-   "win_rate": 0.533
+   "win_rate": 0.5
   },
-  "Magnezone ex Pikachu ex": {
-   "share": 0.0011,
+  "Hisuian Goodra": {
+   "share": 0.0013,
    "players": 2,
-   "win_rate": 0.333
+   "win_rate": 0.154
   },
-  "Mega Blaziken ex Castform Sunny Form": {
-   "share": 0.0006,
-   "players": 1,
+  "Moltres ex Mega Charizard Y ex": {
+   "share": 0.0013,
+   "players": 2,
+   "win_rate": 0.5
+  },
+  "Mega Mewtwo Y ex Giratina ex": {
+   "share": 0.0013,
+   "players": 2,
    "win_rate": 0.4
+  },
+  "Milotic ex Mega Gyarados ex": {
+   "share": 0.0013,
+   "players": 2,
+   "win_rate": 0.222
+  },
+  "Team Rocket's Weezing ex Toxapex": {
+   "share": 0.0013,
+   "players": 2,
+   "win_rate": 0.308
+  },
+  "Growlithe Magby": {
+   "share": 0.0013,
+   "players": 2,
+   "win_rate": 0.143
   },
   "Mega Manectric ex Team Rocket's Electrode": {
    "share": 0.0006,
    "players": 1,
    "win_rate": 0.25
+  },
+  "Greninja Mega Absol ex": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.25
+  },
+  "Luxray Zeraora": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.0
+  },
+  "Wigglytuff ex Igglybuff": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.6
   },
   "Giratina ex Mega Mewtwo X ex": {
    "share": 0.0006,
@@ -546,20 +541,15 @@
    "players": 1,
    "win_rate": 0.0
   },
-  "Charizard Entei ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.571
-  },
-  "Luxray Zeraora": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.0
-  },
   "Team Rocket's Moltres ex Moltres ex": {
    "share": 0.0006,
    "players": 1,
    "win_rate": 0.0
+  },
+  "Charizard Entei ex": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.571
   },
   "Lycanroc ex Mega Lucario ex": {
    "share": 0.0006,
@@ -581,12 +571,17 @@
    "players": 1,
    "win_rate": 0.0
   },
-  "Mega Tyranitar ex Morpeko": {
+  "Armarouge ex Greninja": {
    "share": 0.0006,
    "players": 1,
-   "win_rate": 0.429
+   "win_rate": 0.0
   },
-  "Armarouge ex Greninja": {
+  "Bellibolt ex Magnezone ex": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.0
+  },
+  "Mega Mewtwo X ex": {
    "share": 0.0006,
    "players": 1,
    "win_rate": 0.0
@@ -596,10 +591,10 @@
    "players": 1,
    "win_rate": 0.4
   },
-  "Bellibolt ex Magnezone ex": {
+  "Flygon ex": {
    "share": 0.0006,
    "players": 1,
-   "win_rate": 0.0
+   "win_rate": 0.2
   },
   "Suicune ex Mega Blastoise ex": {
    "share": 0.0006,
@@ -611,30 +606,30 @@
    "players": 1,
    "win_rate": 0.5
   },
-  "Meowscarada ex Meowscarada": {
+  "Alolan Exeggutor ex Exeggutor ex": {
    "share": 0.0006,
    "players": 1,
    "win_rate": 0.4
-  },
-  "Milotic ex Mega Greninja ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.25
-  },
-  "Mega Mawile ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.375
   },
   "Decidueye ex Decidueye": {
    "share": 0.0006,
    "players": 1,
    "win_rate": 0.333
   },
-  "Alolan Exeggutor ex Exeggutor ex": {
+  "Milotic ex Mega Greninja ex": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.25
+  },
+  "Meowscarada ex Meowscarada": {
    "share": 0.0006,
    "players": 1,
    "win_rate": 0.4
+  },
+  "Mega Mawile ex": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.375
   },
   "Mega Venusaur ex Ribombee": {
    "share": 0.0006,
@@ -656,97 +651,17 @@
    "players": 1,
    "win_rate": 0.0
   },
-  "Azumarill Raboot": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.5
-  },
-  "Dragonair Giratina": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.4
-  },
-  "Brambleghast Mega Audino ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.5
-  },
-  "Jolteon ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.333
-  },
-  "Beautifly Dustox": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.25
-  },
-  "Chandelure Oricorio": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.143
-  },
-  "Mega Mewtwo Y ex Flutter Mane ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.0
-  },
-  "Mega Dragonite ex Giratina ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.25
-  },
-  "Wigglytuff ex Wigglytuff": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.5
-  },
-  "Blastoise Regice": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.25
-  },
-  "Paldean Clodsire": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.571
-  },
-  "Dragonite ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.571
-  },
-  "Mega Mewtwo X ex Mantyke": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.286
-  },
-  "Crobat ex Crobat": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.0
-  },
-  "Mega Blastoise ex Blastoise": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.0
-  },
-  "Mega Charizard X ex Mega Charizard Y ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.0
-  },
   "Milotic ex Mega Sharpedo ex": {
    "share": 0.0006,
    "players": 1,
    "win_rate": 0.25
   },
-  "Vaporeon ex Baxcalibur": {
+  "Fuecoco ex Charizard": {
    "share": 0.0006,
    "players": 1,
-   "win_rate": 0.0
+   "win_rate": 0.25
   },
-  "Fuecoco ex Charizard": {
+  "Greninja Mega Sableye ex": {
    "share": 0.0006,
    "players": 1,
    "win_rate": 0.25
@@ -756,10 +671,25 @@
    "players": 1,
    "win_rate": 0.0
   },
-  "Greninja Mega Sableye ex": {
+  "Vaporeon ex Baxcalibur": {
    "share": 0.0006,
    "players": 1,
-   "win_rate": 0.25
+   "win_rate": 0.0
+  },
+  "Mega Charizard X ex Mega Charizard Y ex": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.0
+  },
+  "Mega Blastoise ex Blastoise": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.0
+  },
+  "Paldean Clodsire Koraidon ex": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.688
   },
   "Mimikyu ex Iron Valiant": {
    "share": 0.0006,
@@ -771,6 +701,11 @@
    "players": 1,
    "win_rate": 0.571
   },
+  "Iron Valiant Iron Boulder": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.5
+  },
   "Mega Mewtwo Y ex Gardevoir": {
    "share": 0.0006,
    "players": 1,
@@ -781,85 +716,15 @@
    "players": 1,
    "win_rate": 0.5
   },
-  "Iron Valiant Iron Boulder": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.5
-  },
-  "Umbreon Greninja": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.875
-  },
   "Mega Mewtwo X ex Mega Audino ex": {
    "share": 0.0006,
    "players": 1,
    "win_rate": 0.25
   },
-  "Hisuian Goodra": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.125
-  },
-  "Mega Altaria ex Wigglytuff": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.667
-  },
-  "Garchomp Goomy": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.688
-  },
-  "Gengar Ditto": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.429
-  },
-  "Greninja Umbreon": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.429
-  },
-  "Mega Sceptile ex Sceptile": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.286
-  },
-  "Rotom ex Smeargle": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.25
-  },
-  "Mega Altaria ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.143
-  },
-  "Giratina ex Mimikyu ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.0
-  },
-  "Mega Lucario ex Tyrogue": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.0
-  },
-  "Moltres ex Mega Charizard Y ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.625
-  },
   "Team Rocket's Weezing ex Zoroark ex": {
    "share": 0.0006,
    "players": 1,
    "win_rate": 0.5
-  },
-  "Milotic ex Mega Gyarados ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.0
   },
   "Greninja Decidueye ex": {
    "share": 0.0006,
@@ -867,41 +732,6 @@
    "win_rate": 0.0
   },
   "Butterfree Hisuian Zoroark ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.0
-  },
-  "Umbreon ex Eevee ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.429
-  },
-  "Vaporeon ex Mega Greninja ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.4
-  },
-  "Gengar Darkrai": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.25
-  },
-  "Mega Altaria ex Gourgeist": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.5
-  },
-  "Mega Lucario ex Crabominable": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.0
-  },
-  "Mega Mewtwo X ex Mega Mewtwo Y ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.0
-  },
-  "Mega Kangaskhan ex Mega Mewtwo Y ex": {
    "share": 0.0006,
    "players": 1,
    "win_rate": 0.0
@@ -921,11 +751,6 @@
    "players": 1,
    "win_rate": 0.625
   },
-  "Team Rocket's Weezing ex Toxapex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.571
-  },
   "Solgaleo ex Melmetal": {
    "share": 0.0006,
    "players": 1,
@@ -941,30 +766,15 @@
    "players": 1,
    "win_rate": 0.0
   },
-  "Mega Tyranitar ex Umbreon": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.333
-  },
-  "Milotic ex Chien-Pao ex": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.5
-  },
-  "Garchomp ex Rampardos": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.333
-  },
-  "Whiscash Paldean Clodsire": {
-   "share": 0.0006,
-   "players": 1,
-   "win_rate": 0.429
-  },
   "Jolteon ex Sylveon ex": {
    "share": 0.0006,
    "players": 1,
    "win_rate": 0.571
+  },
+  "Dedenne ex Pikachu ex": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.5
   },
   "Celesteela Guzzlord": {
    "share": 0.0006,
@@ -996,20 +806,85 @@
    "players": 1,
    "win_rate": 0.2
   },
-  "Mega Metagross ex Orthworm": {
+  "Zoroark ex Mega Absol ex": {
    "share": 0.0006,
    "players": 1,
-   "win_rate": 0.0
+   "win_rate": 0.333
   },
   "Solgaleo ex Greninja": {
    "share": 0.0006,
    "players": 1,
    "win_rate": 0.0
   },
-  "Zoroark ex Mega Absol ex": {
+  "Mega Metagross ex Orthworm": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.0
+  },
+  "Mega Lopunny ex Mega Lucario ex": {
    "share": 0.0006,
    "players": 1,
    "win_rate": 0.333
+  },
+  "Mega Lucario ex Snorlax": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.167
+  },
+  "Hydreigon Hoopa ex": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.667
+  },
+  "Indeedee ex": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.571
+  },
+  "Mega Sharpedo ex Dewgong": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.333
+  },
+  "Alolan Ninetales ex Pidgeot": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.143
+  },
+  "Mega Skarmory ex Dialga ex": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.25
+  },
+  "Mega Ampharos ex Raikou ex": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.2
+  },
+  "Vaporeon ex Mega Greninja ex": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.571
+  },
+  "Dustox Teal Mask Ogerpon ex": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.429
+  },
+  "Indeedee ex Giratina ex": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.714
+  },
+  "Mega Mewtwo X ex Pichu": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.5
+  },
+  "Banette Gholdengo": {
+   "share": 0.0006,
+   "players": 1,
+   "win_rate": 0.0
   }
  }
 }
