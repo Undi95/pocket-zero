@@ -1,12 +1,12 @@
 # archetype: Mega Altaria ex Espeon
 # site: Limitless (play.limitlesstcg.com)
-# source: https://play.limitlesstcg.com/tournament/6b0aa03ae0b5cca158bbf6bc/player/frostbill/decklist
-# retrieved: 2026-12-10
-# published: 2026-11-28
-# share: 7.1 % des joueurs (113 sur 1589, 20 tournois de 14 jours)
-# win_rate: 50.7 %
-# list: frostbill, 1e sur 92 (10-2-0), Underground Pocket Pop Up | $20
-# energy: Psychic pour 52 des 52 joueurs qui la déclarent
+# source: https://play.limitlesstcg.com/tournament/6afbca7fb2fccaf0272d4983/player/jlng/decklist
+# retrieved: 2026-12-15
+# published: 2026-12-11
+# share: 6.7 % des joueurs (41 sur 616, 11 tournois de 14 jours)
+# win_rate: 49.8 %
+# list: jlng, 3e sur 126 (9-1-1), Umbreon99's Aura Sphere #16: $20 USD + Top 4 FA
+# energy: Psychic pour 27 des 27 joueurs qui la déclarent
 Energy: Psychic
 1 Igglybuff A4a 59
 1 Mega Altaria ex B1 102

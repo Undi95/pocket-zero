@@ -1,0 +1,22 @@
+# archetype: Umbreon Greninja
+# site: Limitless (play.limitlesstcg.com)
+# source: https://play.limitlesstcg.com/tournament/6b0dc7aae0b5cca158bc0ec0/player/axelniraj/decklist
+# retrieved: 2026-12-15
+# published: 2026-12-05
+# share: 1.5 % des joueurs (9 sur 616, 11 tournois de 14 jours)
+# win_rate: 51.7 %
+# list: axelniraj, 1e sur 104 (10-1-1), The TCGP Arena #12| Prizing £50
+# energy: Darkness pour 4 des 4 joueurs qui la déclarent
+Energy: Darkness
+2 Froakie A1 87
+2 Greninja A1 89
+2 Umbreon A3b 43
+1 Mega Absol ex B1 151
+2 Eevee B1 184
+1 Cyrus A2 150
+2 Rare Candy A3 144
+2 Copycat B1 225
+1 Hiking Trail B2b 69
+1 X Speed P-A 2
+2 Poké Ball P-A 5
+2 Professor's Research P-A 7

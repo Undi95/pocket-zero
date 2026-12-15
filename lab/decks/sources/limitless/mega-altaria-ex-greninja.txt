@@ -1,12 +1,12 @@
 # archetype: Mega Altaria ex Greninja
 # site: Limitless (play.limitlesstcg.com)
-# source: https://play.limitlesstcg.com/tournament/6afa79b5ee43ef7891475eee/player/preluxe/decklist
-# retrieved: 2026-12-10
-# published: 2026-12-04
-# share: 3.7 % des joueurs (58 sur 1589, 20 tournois de 14 jours)
-# win_rate: 49.1 %
-# list: preluxe, 5e sur 116 (8-1-0), Umbreon99's Aura Sphere #15: $10 USD + Top 2 FA
-# energy: Psychic pour 26 des 27 joueurs qui la déclarent
+# source: https://play.limitlesstcg.com/tournament/6afbca7fb2fccaf0272d4983/player/momonagi/decklist
+# retrieved: 2026-12-15
+# published: 2026-12-11
+# share: 3.7 % des joueurs (23 sur 616, 11 tournois de 14 jours)
+# win_rate: 49.3 %
+# list: momonagi, 2e sur 126 (9-2-1), Umbreon99's Aura Sphere #16: $20 USD + Top 4 FA
+# energy: Psychic pour 16 des 17 joueurs qui la déclarent
 Energy: Psychic
 2 Froakie A1 87
 2 Greninja A1 89
@@ -16,6 +16,7 @@ Energy: Psychic
 1 Cyrus A2 150
 2 Rare Candy A3 144
 2 Copycat B1 225
-2 Lucky Egg B3 148
+1 Lucky Egg B3 148
+1 Small Balloon B3b 64
 2 Poké Ball P-A 5
 2 Professor's Research P-A 7
