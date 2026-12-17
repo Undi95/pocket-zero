@@ -1,9 +1,9 @@
 # archetype: Mega Lucario ex Greninja
 # site: Limitless (play.limitlesstcg.com)
 # source: https://play.limitlesstcg.com/tournament/6afa79b5ee43ef7891475eee/player/supreme13/decklist
-# retrieved: 2026-12-15
+# retrieved: 2026-12-17
 # published: 2026-12-04
-# share: 1.5 % des joueurs (9 sur 616, 11 tournois de 14 jours)
+# share: 1.6 % des joueurs (9 sur 549, 12 tournois de 14 jours)
 # win_rate: 55.1 %
 # list: supreme13, 6e sur 116 (7-2-0), Umbreon99's Aura Sphere #15: $10 USD + Top 2 FA
 # energy: Fighting pour 9 des 9 joueurs qui la déclarent

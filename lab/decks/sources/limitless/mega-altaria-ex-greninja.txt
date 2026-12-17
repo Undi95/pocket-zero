@@ -1,12 +1,12 @@
 # archetype: Mega Altaria ex Greninja
 # site: Limitless (play.limitlesstcg.com)
 # source: https://play.limitlesstcg.com/tournament/6afbca7fb2fccaf0272d4983/player/momonagi/decklist
-# retrieved: 2026-12-15
+# retrieved: 2026-12-17
 # published: 2026-12-11
-# share: 3.7 % des joueurs (23 sur 616, 11 tournois de 14 jours)
-# win_rate: 49.3 %
+# share: 4.0 % des joueurs (22 sur 549, 12 tournois de 14 jours)
+# win_rate: 48.1 %
 # list: momonagi, 2e sur 126 (9-2-1), Umbreon99's Aura Sphere #16: $20 USD + Top 4 FA
-# energy: Psychic pour 16 des 17 joueurs qui la déclarent
+# energy: Psychic pour 17 des 18 joueurs qui la déclarent
 Energy: Psychic
 2 Froakie A1 87
 2 Greninja A1 89

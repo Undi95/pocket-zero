@@ -1,10 +1,10 @@
 # archetype: Hoopa ex Mega Absol ex
 # site: Limitless (play.limitlesstcg.com)
 # source: https://play.limitlesstcg.com/tournament/6afa79b5ee43ef7891475eee/player/khabibie/decklist
-# retrieved: 2026-12-15
+# retrieved: 2026-12-17
 # published: 2026-12-04
-# share: 5.5 % des joueurs (34 sur 616, 11 tournois de 14 jours)
-# win_rate: 47.5 %
+# share: 4.9 % des joueurs (27 sur 549, 12 tournois de 14 jours)
+# win_rate: 45.5 %
 # list: khabibie, 8e sur 116 (6-2-1), Umbreon99's Aura Sphere #15: $10 USD + Top 2 FA
 # energy: Darkness pour 21 des 21 joueurs qui la déclarent
 Energy: Darkness
