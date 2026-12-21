@@ -1,12 +1,12 @@
 # archetype: Hoopa ex Mega Absol ex
 # site: Limitless (play.limitlesstcg.com)
-# source: https://play.limitlesstcg.com/tournament/6afa79b5ee43ef7891475eee/player/khabibie/decklist
-# retrieved: 2026-12-17
-# published: 2026-12-04
-# share: 4.9 % des joueurs (27 sur 549, 12 tournois de 14 jours)
-# win_rate: 45.5 %
-# list: khabibie, 8e sur 116 (6-2-1), Umbreon99's Aura Sphere #15: $10 USD + Top 2 FA
-# energy: Darkness pour 21 des 21 joueurs qui la déclarent
+# source: https://play.limitlesstcg.com/tournament/6b202d330b0fde77631ddf1d/player/axelniraj/decklist
+# retrieved: 2026-12-21
+# published: 2026-12-19
+# share: 1.7 % des joueurs (16 sur 931, 13 tournois de 14 jours)
+# win_rate: 43.1 %
+# list: axelniraj, 4e sur 322 (9-3-0), PMPT #54 - LEGEND OF THE SILVER OCEAN! | $100 USD
+# energy: Darkness pour 13 des 13 joueurs qui la déclarent
 Energy: Darkness
 1 Darkrai ex A2 110
 1 Mega Absol ex B1 151

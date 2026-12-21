@@ -1,0 +1,21 @@
+# archetype: Umbreon Hydreigon
+# site: Limitless (play.limitlesstcg.com)
+# source: https://play.limitlesstcg.com/tournament/6b240927d3a8bbad6366bdf7/player/two_biib/decklist
+# retrieved: 2026-12-21
+# published: 2026-12-17
+# share: 1.1 % des joueurs (10 sur 931, 13 tournois de 14 jours)
+# win_rate: 43.9 %
+# list: two_biib, 7e sur 99 (7-3-0), Underground Pocket Pop Up | $20
+# energy: Darkness pour 2 des 2 joueurs qui la déclarent
+Energy: Darkness
+2 Umbreon A3b 43
+1 Mega Absol ex B1 151
+2 Deino B1 155
+2 Hydreigon B1 157
+2 Eevee B1 184
+1 Cyrus A2 150
+2 Rare Candy A3 144
+2 Copycat B1 225
+2 Deceptive Needle B4 148
+2 Poké Ball P-A 5
+2 Professor's Research P-A 7
