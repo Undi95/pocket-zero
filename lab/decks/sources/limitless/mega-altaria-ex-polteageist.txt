@@ -1,12 +1,12 @@
 # archetype: Mega Altaria ex Polteageist
 # site: Limitless (play.limitlesstcg.com)
 # source: https://play.limitlesstcg.com/tournament/6b240927d3a8bbad6366bdf7/player/karasutcgp/decklist
-# retrieved: 2026-12-21
+# retrieved: 2026-12-24
 # published: 2026-12-17
-# share: 2.7 % des joueurs (25 sur 931, 13 tournois de 14 jours)
-# win_rate: 46.0 %
+# share: 2.6 % des joueurs (43 sur 1630, 20 tournois de 14 jours)
+# win_rate: 43.8 %
 # list: karasutcgp, 12e sur 99 (6-1-2), Underground Pocket Pop Up | $20
-# energy: Psychic pour 12 des 12 joueurs qui la déclarent
+# energy: Psychic pour 25 des 25 joueurs qui la déclarent
 Energy: Psychic
 1 Comfey A3 80
 1 Mega Altaria ex B1 102

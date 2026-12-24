@@ -1,12 +1,12 @@
 # archetype: Mega Altaria ex Espeon
 # site: Limitless (play.limitlesstcg.com)
 # source: https://play.limitlesstcg.com/tournament/6afbca7fb2fccaf0272d4983/player/jlng/decklist
-# retrieved: 2026-12-21
+# retrieved: 2026-12-24
 # published: 2026-12-11
-# share: 3.7 % des joueurs (34 sur 931, 13 tournois de 14 jours)
-# win_rate: 52.8 %
+# share: 2.9 % des joueurs (48 sur 1630, 20 tournois de 14 jours)
+# win_rate: 50.2 %
 # list: jlng, 3e sur 126 (9-1-1), Umbreon99's Aura Sphere #16: $20 USD + Top 4 FA
-# energy: Psychic pour 18 des 18 joueurs qui la déclarent
+# energy: Psychic pour 25 des 25 joueurs qui la déclarent
 Energy: Psychic
 1 Igglybuff A4a 59
 1 Mega Altaria ex B1 102

@@ -1,12 +1,12 @@
 # archetype: Hoopa ex Mega Absol ex
 # site: Limitless (play.limitlesstcg.com)
-# source: https://play.limitlesstcg.com/tournament/6b202d330b0fde77631ddf1d/player/axelniraj/decklist
-# retrieved: 2026-12-21
-# published: 2026-12-19
-# share: 1.7 % des joueurs (16 sur 931, 13 tournois de 14 jours)
-# win_rate: 43.1 %
-# list: axelniraj, 4e sur 322 (9-3-0), PMPT #54 - LEGEND OF THE SILVER OCEAN! | $100 USD
-# energy: Darkness pour 13 des 13 joueurs qui la déclarent
+# source: https://play.limitlesstcg.com/tournament/6b215eaa0b0fde77631deb01/player/khabibie/decklist
+# retrieved: 2026-12-24
+# published: 2026-12-20
+# share: 1.8 % des joueurs (29 sur 1630, 20 tournois de 14 jours)
+# win_rate: 48.5 %
+# list: khabibie, 2e sur 85 (9-2-0), The TCGP Arena #13| Prizing £15
+# energy: Darkness pour 18 des 18 joueurs qui la déclarent
 Energy: Darkness
 1 Darkrai ex A2 110
 1 Mega Absol ex B1 151
