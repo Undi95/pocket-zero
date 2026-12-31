@@ -1,10 +1,10 @@
 # archetype: Hoopa ex Mega Sableye ex
 # site: Limitless (play.limitlesstcg.com)
 # source: https://play.limitlesstcg.com/tournament/6b1bc1960b0fde77631db34e/player/momonagi/decklist
-# retrieved: 2026-12-28
+# retrieved: 2026-12-31
 # published: 2026-12-25
-# share: 1.5 % des joueurs (30 sur 1959, 20 tournois de 14 jours)
-# win_rate: 56.9 %
+# share: 1.4 % des joueurs (28 sur 1984, 20 tournois de 14 jours)
+# win_rate: 54.7 %
 # list: momonagi, 1e sur 162 (10-1-1), Tropical Hour's Weekly #2: Christmas Bash | 20$
 # energy: Darkness pour 19 des 19 joueurs qui la déclarent
 Energy: Darkness

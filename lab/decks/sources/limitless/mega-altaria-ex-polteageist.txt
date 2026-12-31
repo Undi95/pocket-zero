@@ -1,10 +1,10 @@
 # archetype: Mega Altaria ex Polteageist
 # site: Limitless (play.limitlesstcg.com)
 # source: https://play.limitlesstcg.com/tournament/6b289802d5f70d6bd1a1d8d7/player/siah/decklist
-# retrieved: 2026-12-28
+# retrieved: 2026-12-31
 # published: 2026-12-24
-# share: 2.6 % des joueurs (50 sur 1959, 20 tournois de 14 jours)
-# win_rate: 45.1 %
+# share: 2.6 % des joueurs (52 sur 1984, 20 tournois de 14 jours)
+# win_rate: 43.7 %
 # list: siah, 7e sur 211 (9-2-0), Underground Pocket Xmas Eve Tourney | $100 USD
 # energy: Psychic pour 30 des 30 joueurs qui la déclarent
 Energy: Psychic

@@ -1,12 +1,12 @@
 # archetype: Mega Altaria ex Greninja
 # site: Limitless (play.limitlesstcg.com)
 # source: https://play.limitlesstcg.com/tournament/6b289802d5f70d6bd1a1d8d7/player/zulhensom/decklist
-# retrieved: 2026-12-28
+# retrieved: 2026-12-31
 # published: 2026-12-24
-# share: 3.0 % des joueurs (58 sur 1959, 20 tournois de 14 jours)
-# win_rate: 52.5 %
+# share: 3.0 % des joueurs (60 sur 1984, 20 tournois de 14 jours)
+# win_rate: 53.8 %
 # list: zulhensom, 2e sur 211 (11-2-0), Underground Pocket Xmas Eve Tourney | $100 USD
-# energy: Psychic pour 25 des 25 joueurs qui la déclarent
+# energy: Psychic pour 24 des 24 joueurs qui la déclarent
 Energy: Psychic
 2 Froakie A1 87
 2 Greninja A1 89
